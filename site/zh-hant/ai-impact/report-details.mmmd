@@ -201,8 +201,10 @@ id: process_links
 ----
 #### 關於抽籤的更多資訊
 
+- 部落格文章 – [*民主源於設計：我們如何打造多元的 AI 討論*](https://innovation.ca.gov/blog/posts/democracy-by-design/)（英文）
+- 資料論文 – [*匯聚加州 - 組建反映全州樣貌的討論小組*](https://hub.innovation.ca.gov/data/convening-california/)（英文）
 - [我們的抽籤程式碼](https://github.com/cagov/caldata-engaged-california/blob/main/notebooks/AI%20Engagement%20-%20Sortition/ai_engagement_sortition.ipynb)
-- Sortition Foundation，[*為什麼使用抽籤演算法？*](https://sortitionfoundation.github.io/sortition-algorithms/animated-intro.html)（英文）
+- Sortition Foundation – [*為什麼使用抽籤演算法？*](https://sortitionfoundation.github.io/sortition-algorithms/animated-intro.html)（英文）
 
 ----
 id: ranking_policy_ideas
